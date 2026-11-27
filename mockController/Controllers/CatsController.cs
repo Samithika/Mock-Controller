@@ -56,7 +56,7 @@ namespace mock.depart.Controllers
         }
 
         [HttpGet]
-        public ActionResult<int> ChiffreChanceux()
+        public virtual ActionResult<int> ChiffreChanceux()
         {
             return Ok(_service.ChiffreChanceux());
         }
